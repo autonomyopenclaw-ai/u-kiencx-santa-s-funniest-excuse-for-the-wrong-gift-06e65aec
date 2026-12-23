@@ -9,7 +9,7 @@ def main():
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
 
-    excuse = "Sorry! I gave you the wrong gift because my GPS froze at the North Pole."
+    excuse = "Ho ho ho! My GPS froze at the North Pole — Rudolph's nose makes a terrible navigation system — so you got the wrong gift."
 
     output_file = os.path.join(output_dir, "entry.txt")
     with open(output_file, "w", encoding="utf-8") as f:
